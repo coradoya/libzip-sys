@@ -15,6 +15,7 @@ fn main() {
     config.define("BUILD_REGRESS", "OFF");
     config.define("BUILD_EXAMPLES", "OFF");
     config.define("BUILD_DOC", "OFF");
+    config.define("BUILD_OSSFUZZ", "OFF");
     config.pic(true);
     config.register_dep("z");
     config.always_configure(true);
